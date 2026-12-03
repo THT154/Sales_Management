@@ -36,7 +36,7 @@ Python 3.10–3.12, MySQL 8.x, Windows 10/11. MySQL phải cho phép kết nối
    python run_desktop.py
    ```
 
-   Cửa sổ chương trình chính là ứng dụng desktop PyQt5. API chạy nền để client desktop truy cập dữ liệu tập trung. Khi khởi động lần đầu, server tự tạo tài khoản quản trị `admin` với mật khẩu tạm `admin`; lần đăng nhập đầu sẽ yêu cầu đổi mật khẩu.
+   Cửa sổ chương trình chính là ứng dụng desktop PyQt5. Nếu thư mục `.venv` tồn tại, launcher tự chuyển sang Python trong môi trường đó. API chạy nền để client desktop truy cập dữ liệu tập trung. Khi khởi động lần đầu, server tự tạo tài khoản quản trị `admin` với mật khẩu tạm `admin`; lần đăng nhập đầu sẽ yêu cầu đổi mật khẩu. Hãy khởi động MySQL trong XAMPP trước và xác nhận cổng khớp với `DATABASE_URL` (mặc định `2025`).
 
 5. Để tạo bộ dữ liệu cửa hàng cà phê đã hoạt động trong 3 tháng gần nhất, khởi động server thành công một lần rồi chạy từ thư mục dự án:
 

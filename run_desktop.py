@@ -18,6 +18,23 @@ import threading
 import time
 import urllib.error
 import urllib.request
+from pathlib import Path
+
+# Prefer this project's virtual environment when the launcher is run with a
+# system Python. This avoids starting the API under one interpreter and then
+# failing to import desktop dependencies such as qtawesome from another.
+_PROJECT_ROOT = Path(__file__).resolve().parent
+_VENV_PYTHON = _PROJECT_ROOT / ".venv" / "Scripts" / "python.exe"
+_REEXEC_GUARD = "SALESHUB_VENV_REEXEC"
+if (
+    _VENV_PYTHON.is_file()
+    and not os.environ.get(_REEXEC_GUARD)
+    and Path(sys.executable).resolve() != _VENV_PYTHON.resolve()
+):
+    print("Đang chuyển sang Python trong .venv của SalesHub...", flush=True)
+    environment = os.environ.copy()
+    environment[_REEXEC_GUARD] = "1"
+    os.execve(str(_VENV_PYTHON), [str(_VENV_PYTHON), *sys.argv], environment)
 
 from dotenv import load_dotenv
 import uvicorn
@@ -60,6 +77,22 @@ def _wait_for_server(api_url: str, thread: threading.Thread) -> bool:
 
 
 def main() -> None:
+    # Fail before starting the API if the selected interpreter lacks desktop
+    # packages. This turns a late traceback into an actionable setup message.
+    import importlib.util
+
+    missing = [
+        package for package in ("PyQt5", "qtawesome", "matplotlib")
+        if importlib.util.find_spec(package) is None
+    ]
+    if missing:
+        print(
+            "Thiếu thư viện giao diện: " + ", ".join(missing) + ".\n"
+            "Hãy kích hoạt .venv rồi chạy: python -m pip install -r requirements.txt",
+            file=sys.stderr,
+        )
+        raise SystemExit(1)
+
     host = os.getenv("SERVER_HOST", "0.0.0.0")
     port = int(os.getenv("SERVER_PORT", "8000"))
     api_url = os.getenv("CLIENT_API_URL", f"http://127.0.0.1:{port}").rstrip("/")
