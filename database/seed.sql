@@ -1,0 +1,5 @@
+-- The legacy fixed SQL sample rows were replaced with a repeatable,
+-- three-month café dataset generator that also hashes staff passwords.
+-- From the project root, configure .env and run:
+--     python -m server.seed_data
+-- The loader is additive, transactional, and safe to run again.

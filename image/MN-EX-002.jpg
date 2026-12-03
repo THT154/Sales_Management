@@ -1,0 +1,890 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" prefix="content: http://purl.org/rss/1.0/modules/content/  dc: http://purl.org/dc/terms/  foaf: http://xmlns.com/foaf/0.1/  og: http://ogp.me/ns#  rdfs: http://www.w3.org/2000/01/rdf-schema#  schema: http://schema.org/  sioc: http://rdfs.org/sioc/ns#  sioct: http://rdfs.org/sioc/types#  skos: http://www.w3.org/2004/02/skos/core#  xsd: http://www.w3.org/2001/XMLSchema# ">
+ <head>
+ <meta name="facebook-domain-verification" content="2zw0187vonlrila6ke3fd8vk38orip" />
+<!-- Global site tag (gtag.js) - Google Ads: 946316759 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-946316759"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'AW-946316759');
+</script>
+
+<!-- Google Tag Manager -->
+
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+
+})(window,document,'script','dataLayer','GTM-T9LQCW');</script>
+
+<!-- End Google Tag Manager -->
+  <meta charset="utf-8" />
+<meta name="Generator" content="Drupal 9 (https://www.drupal.org); Commerce 2" />
+<meta name="MobileOptimized" content="width" />
+<meta name="HandheldFriendly" content="true" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="icon" href="/core/misc/favicon.ico" type="image/vnd.microsoft.icon" />
+<link rel="canonical" href="https://www.dutchlady.com.vn/nutrition" />
+<link rel="shortlink" href="https://www.dutchlady.com.vn/node/11" />
+
+  <title>Dairy Nutrition | dutchlady</title>
+  <link rel="stylesheet" media="all" href="/core/themes/stable/css/system/components/ajax-progress.module.css?t5afsv" />
+<link rel="stylesheet" media="all" href="/core/themes/stable/css/system/components/align.module.css?t5afsv" />
+<link rel="stylesheet" media="all" href="/core/themes/stable/css/system/components/autocomplete-loading.module.css?t5afsv" />
+<link rel="stylesheet" media="all" href="/core/themes/stable/css/system/components/fieldgroup.module.css?t5afsv" />
+<link rel="stylesheet" media="all" href="/core/themes/stable/css/system/components/container-inline.module.css?t5afsv" />
+<link rel="stylesheet" media="all" href="/core/themes/stable/css/system/components/clearfix.module.css?t5afsv" />
+<link rel="stylesheet" media="all" href="/core/themes/stable/css/system/components/details.module.css?t5afsv" />
+<link rel="stylesheet" media="all" href="/core/themes/stable/css/system/components/hidden.module.css?t5afsv" />
+<link rel="stylesheet" media="all" href="/core/themes/stable/css/system/components/item-list.module.css?t5afsv" />
+<link rel="stylesheet" media="all" href="/core/themes/stable/css/system/components/js.module.css?t5afsv" />
+<link rel="stylesheet" media="all" href="/core/themes/stable/css/system/components/nowrap.module.css?t5afsv" />
+<link rel="stylesheet" media="all" href="/core/themes/stable/css/system/components/position-container.module.css?t5afsv" />
+<link rel="stylesheet" media="all" href="/core/themes/stable/css/system/components/progress.module.css?t5afsv" />
+<link rel="stylesheet" media="all" href="/core/themes/stable/css/system/components/reset-appearance.module.css?t5afsv" />
+<link rel="stylesheet" media="all" href="/core/themes/stable/css/system/components/resize.module.css?t5afsv" />
+<link rel="stylesheet" media="all" href="/core/themes/stable/css/system/components/sticky-header.module.css?t5afsv" />
+<link rel="stylesheet" media="all" href="/core/themes/stable/css/system/components/system-status-counter.css?t5afsv" />
+<link rel="stylesheet" media="all" href="/core/themes/stable/css/system/components/system-status-report-counters.css?t5afsv" />
+<link rel="stylesheet" media="all" href="/core/themes/stable/css/system/components/system-status-report-general-info.css?t5afsv" />
+<link rel="stylesheet" media="all" href="/core/themes/stable/css/system/components/tabledrag.module.css?t5afsv" />
+<link rel="stylesheet" media="all" href="/core/themes/stable/css/system/components/tablesort.module.css?t5afsv" />
+<link rel="stylesheet" media="all" href="/core/themes/stable/css/system/components/tree-child.module.css?t5afsv" />
+<link rel="stylesheet" media="all" href="/modules/contrib/simple_popup_blocks/css/simple_popup_blocks.css?t5afsv" />
+<link rel="stylesheet" media="all" href="/modules/contrib/paragraphs/css/paragraphs.unpublished.css?t5afsv" />
+<link rel="stylesheet" media="all" href="/core/themes/stable/css/core/assets/vendor/normalize-css/normalize.css?t5afsv" />
+<link rel="stylesheet" media="all" href="/core/themes/stable/css/core/normalize-fixes.css?t5afsv" />
+<link rel="stylesheet" media="all" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+<link rel="stylesheet" media="all" href="https://fonts.googleapis.com/css?family=Roboto|Open+Sans" />
+<link rel="stylesheet" media="all" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" />
+<link rel="stylesheet" media="all" href="https://unpkg.com/aos@next/dist/aos.css" />
+<link rel="stylesheet" media="all" href="/themes/contrib/yg_business/css/carousel.css?t5afsv" />
+<link rel="stylesheet" media="all" href="/themes/contrib/yg_business/css/animate.css?t5afsv" />
+<link rel="stylesheet" media="all" href="/themes/contrib/yg_business/css/swiper.min.css?t5afsv" />
+<link rel="stylesheet" media="all" href="/themes/contrib/yg_business/fonts/icofont/icofont.css?t5afsv" />
+<link rel="stylesheet" media="all" href="/themes/contrib/yg_business/css/style.css?t5afsv" />
+<link rel="stylesheet" media="all" href="/themes/contrib/yg_business/css/custom.css?t5afsv" />
+<link rel="stylesheet" media="all" href="/themes/contrib/yg_business/css/standard.css?t5afsv" />
+<link rel="stylesheet" media="all" href="/core/themes/classy/css/components/action-links.css?t5afsv" />
+<link rel="stylesheet" media="all" href="/core/themes/classy/css/components/breadcrumb.css?t5afsv" />
+<link rel="stylesheet" media="all" href="/core/themes/classy/css/components/button.css?t5afsv" />
+<link rel="stylesheet" media="all" href="/core/themes/classy/css/components/collapse-processed.css?t5afsv" />
+<link rel="stylesheet" media="all" href="/core/themes/classy/css/components/container-inline.css?t5afsv" />
+<link rel="stylesheet" media="all" href="/core/themes/classy/css/components/details.css?t5afsv" />
+<link rel="stylesheet" media="all" href="/core/themes/classy/css/components/exposed-filters.css?t5afsv" />
+<link rel="stylesheet" media="all" href="/core/themes/classy/css/components/field.css?t5afsv" />
+<link rel="stylesheet" media="all" href="/core/themes/classy/css/components/form.css?t5afsv" />
+<link rel="stylesheet" media="all" href="/core/themes/classy/css/components/icons.css?t5afsv" />
+<link rel="stylesheet" media="all" href="/core/themes/classy/css/components/inline-form.css?t5afsv" />
+<link rel="stylesheet" media="all" href="/core/themes/classy/css/components/item-list.css?t5afsv" />
+<link rel="stylesheet" media="all" href="/core/themes/classy/css/components/link.css?t5afsv" />
+<link rel="stylesheet" media="all" href="/core/themes/classy/css/components/links.css?t5afsv" />
+<link rel="stylesheet" media="all" href="/core/themes/classy/css/components/menu.css?t5afsv" />
+<link rel="stylesheet" media="all" href="/core/themes/classy/css/components/more-link.css?t5afsv" />
+<link rel="stylesheet" media="all" href="/core/themes/classy/css/components/pager.css?t5afsv" />
+<link rel="stylesheet" media="all" href="/core/themes/classy/css/components/tabledrag.css?t5afsv" />
+<link rel="stylesheet" media="all" href="/core/themes/classy/css/components/tableselect.css?t5afsv" />
+<link rel="stylesheet" media="all" href="/core/themes/classy/css/components/tablesort.css?t5afsv" />
+<link rel="stylesheet" media="all" href="/core/themes/classy/css/components/tabs.css?t5afsv" />
+<link rel="stylesheet" media="all" href="/core/themes/classy/css/components/textarea.css?t5afsv" />
+<link rel="stylesheet" media="all" href="/core/themes/classy/css/components/ui-dialog.css?t5afsv" />
+<link rel="stylesheet" media="all" href="/core/themes/classy/css/components/messages.css?t5afsv" />
+
+  <script src="/core/assets/vendor/modernizr/modernizr.min.js?v=3.11.7"></script>
+<script src="/core/misc/modernizr-additional-tests.js?v=3.11.7"></script>
+
+  <link href="https://fonts.googleapis.com/css?family=Roboto&display=swap" rel="stylesheet">
+  <!-- <link rel="stylesheet" href="/sites/default/files/css/menu_icons.css"> -->
+<!-- Facebook Pixel Code -->
+<script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '307715213246703');
+  fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=307715213246703&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Facebook Pixel Code -->
+ </head>
+ <body class="path-node page-node-type-page">
+<!-- Google Tag Manager (noscript) -->
+
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T9LQCW"
+
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+<!-- End Google Tag Manager (noscript) -->
+   <a href="#main-content" class="visually-hidden focusable skip-link">
+     Skip to main content
+   </a>
+   
+     <div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas>
+    <header>
+    <nav class="navbar navbar-expand-lg navbar-light" id="mainNav">
+        <div class="logo-mobile">
+            <a href="/"
+               class="logo-header navbar-brand mx-auto d-block text-center order-0 order-md-0 w-15">
+                <div class="wrapper-logo">
+                    <div class="logo">
+                        <img src="https://www.dutchlady.com.vn/themes/contrib/yg_business/logo1.png" alt="" />
+                    </div>
+                </div>
+            </a>
+        </div>
+        <div class="container">
+            
+            <button class="navbar-toggler navbar-toggler-right" type="button" data-toggle="collapse" data-target="#navbarResponsive"  aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+                <i class="fa fa-bars"></i>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarResponsive">
+                
+                  <div class="region region-primary-menu">
+    <nav role="navigation" aria-labelledby="block-yg-business-main-menu-menu" id="block-yg-business-main-menu" class="block block-menu navigation menu--main">
+            
+  <h2 class="visually-hidden" id="block-yg-business-main-menu-menu">Main navigation</h2>
+  
+
+        <ul  data-region="primary_menu" class="menu navbar-nav ml-auto">
+ 
+                  <li class="menu-icon menu-icon-58 text-uppercase nav-item menu-item">
+          <!-- <a href="/index.php/cauchuyendinhduong" data-drupal-link-system-path="node/81">Câu chuyện dinh dưỡng</a> -->
+                                  <a class=" text-uppercase" href="/index.php/cauchuyendinhduong">Câu chuyện dinh dưỡng</a>
+                                
+                                
+
+
+                            
+        </li>  
+        
+           <li class="menu menu-level-0 dropdown nav-item-1 nav-item">     
+        
+                  <a class="text-uppercase">Sản phẩm</a>
+                <div class="arrow-menu"></div>
+                          
+    <ul class="menu menu-level-1 dropdown-menu" aria-labelledby="navbarDropdown">
+   
+ 
+           <li class="menu menu-level-1 dropdown nav-item-1 nav-item">     
+        
+                  <a class="text-uppercase">Dutch Lady</a>
+                <div class="arrow-menu"></div>
+                          
+    <ul class="dropdown-menu dropdown-sub">
+
+   
+ 
+                  <li class="menu-icon menu-icon-7 text-uppercase nav-item menu-item">
+          <!-- <a href="/index.php/san-pham/sua-tuoi-dutch-lady" data-drupal-link-system-path="product/1">Sữa tươi Dutch Lady</a> -->
+                                  <a class=" text-uppercase" href="/index.php/san-pham/sua-tuoi-dutch-lady">Sữa tươi Dutch Lady</a>
+                                
+                                
+
+
+                            
+        </li>  
+        
+                  <li class="menu-icon menu-icon-18 text-uppercase nav-item menu-item">
+          <!-- <a href="/index.php/san-pham/sua-bich-dutch-lady" data-drupal-link-system-path="product/12">Sữa bịch Dutch Lady (220ml)</a> -->
+                                  <a class=" text-uppercase" href="/index.php/san-pham/sua-bich-dutch-lady">Sữa bịch Dutch Lady (220ml)</a>
+                                
+                                
+
+
+                            
+        </li>  
+        
+                  <li class="menu-icon menu-icon-55 text-uppercase nav-item menu-item">
+          <!-- <a href="/index.php/san-pham/sua-bich-dutch-lady-180ml" data-drupal-link-system-path="product/28">Sữa bịch Dutch Lady (180ML)</a> -->
+                                  <a class=" text-uppercase" href="/index.php/san-pham/sua-bich-dutch-lady-180ml">Sữa bịch Dutch Lady (180ML)</a>
+                                
+                                
+
+
+                            
+        </li>  
+        
+                  <li class="menu-icon menu-icon-21 text-uppercase nav-item menu-item">
+          <!-- <a href="/index.php/san-pham/sua-dutch-lady-cao-khoe" data-drupal-link-system-path="product/7">Sữa Dutch Lady cao khỏe</a> -->
+                                  <a class=" text-uppercase" href="/index.php/san-pham/sua-dutch-lady-cao-khoe">Sữa Dutch Lady cao khỏe</a>
+                                
+                                
+
+
+                            
+        </li>  
+        
+                  <li class="menu-icon menu-icon-19 text-uppercase nav-item menu-item">
+          <!-- <a href="/index.php/san-pham/sua-bich-dutch-lady-cao-khoe" data-drupal-link-system-path="product/22">SỮA BỊCH DUTCH LADY CAO KHỎE</a> -->
+                                  <a class=" text-uppercase" href="/index.php/san-pham/sua-bich-dutch-lady-cao-khoe">SỮA BỊCH DUTCH LADY CAO KHỎE</a>
+                                
+                                
+
+
+                            
+        </li>  
+        
+                  <li class="menu-icon menu-icon-62 text-uppercase nav-item menu-item">
+          <!-- <a href="/index.php/san-pham/sua-dutch-lady-omegasmart" data-drupal-link-system-path="product/31">SỮA DUTCH LADY OMEGASMART</a> -->
+                                  <a class=" text-uppercase" href="/index.php/san-pham/sua-dutch-lady-omegasmart">SỮA DUTCH LADY OMEGASMART</a>
+                                
+                                
+
+
+                            
+        </li>  
+        
+                  <li class="menu-icon menu-icon-23 text-uppercase nav-item menu-item">
+          <!-- <a href="/index.php/san-pham/kem-dac-co-duong-dutch-lady" data-drupal-link-system-path="product/10">Sữa Đặc Có Đường Dutch Lady</a> -->
+                                  <a class=" text-uppercase" href="/index.php/san-pham/kem-dac-co-duong-dutch-lady">Sữa Đặc Có Đường Dutch Lady</a>
+                                
+                                
+
+
+                            
+        </li>  
+        
+                  <li class="menu-icon menu-icon-59 text-uppercase nav-item menu-item">
+          <!-- <a href="/index.php/san-pham/nguyen-kem-dutch-lady" data-drupal-link-system-path="product/30">Nguyên kem Dutch Lady</a> -->
+                                  <a class=" text-uppercase" href="/index.php/san-pham/nguyen-kem-dutch-lady">Nguyên kem Dutch Lady</a>
+                                
+                                
+
+
+                            
+        </li>  
+        
+</ul>
+
+
+                   
+       </li> 
+  
+           <li class="menu menu-level-1 dropdown nav-item-1 nav-item">     
+        
+                  <a class="text-uppercase">FRISTI</a>
+                <div class="arrow-menu"></div>
+                          
+    <ul class="dropdown-menu dropdown-sub">
+
+   
+ 
+                  <li class="menu-icon menu-icon-42 text-uppercase nav-item menu-item">
+          <!-- <a href="/index.php/san-pham/thuc-uong-dinh-duong-vi-chua-fristi" data-drupal-link-system-path="product/2">Thức uống dinh dưỡng vị chua Fristi</a> -->
+                                  <a class=" text-uppercase" href="/index.php/san-pham/thuc-uong-dinh-duong-vi-chua-fristi">Thức uống dinh dưỡng vị chua Fristi</a>
+                                
+                                
+
+
+                            
+        </li>  
+        
+                  <li class="menu-icon menu-icon-43 text-uppercase nav-item menu-item">
+          <!-- <a href="/index.php/san-pham/thuc-uong-tu-sua-chua-len-men-tu-nhien-fristi" data-drupal-link-system-path="product/27">Thức uống từ sữa chua lên men tự nhiên Fristi</a> -->
+                                  <a class=" text-uppercase" href="/index.php/san-pham/thuc-uong-tu-sua-chua-len-men-tu-nhien-fristi">Thức uống từ sữa chua lên men tự nhiên Fristi</a>
+                                
+                                
+
+
+                            
+        </li>  
+        
+</ul>
+
+
+                   
+       </li> 
+  
+           <li class="menu menu-level-1 dropdown nav-item-1 nav-item">     
+        
+                  <a class="text-uppercase" href="http://www.yomost.com.vn/">YOMOST</a>
+                <div class="arrow-menu"></div>
+                          
+    <ul class="dropdown-menu dropdown-sub">
+
+   
+ 
+                  <li class="menu-icon menu-icon-45 text-uppercase nav-item menu-item">
+          <!-- <a href="/index.php/san-pham/sua-chua-uong-yomost" data-drupal-link-system-path="product/25">SỮA CHUA UỐNG YOMOST </a> -->
+                                  <a class=" text-uppercase" href="/index.php/san-pham/sua-chua-uong-yomost">SỮA CHUA UỐNG YOMOST </a>
+                                
+                                
+
+
+                            
+        </li>  
+        
+</ul>
+
+
+                   
+       </li> 
+  
+           <li class="menu menu-level-1 dropdown nav-item-1 nav-item">     
+        
+                  <a class="text-uppercase">Hoàn Hảo</a>
+                <div class="arrow-menu"></div>
+                          
+    <ul class="dropdown-menu dropdown-sub">
+
+   
+ 
+                  <li class="menu-icon menu-icon-47 text-uppercase nav-item menu-item">
+          <!-- <a href="/index.php/san-pham/kem-dac-co-duong-nhan-hieu-hoan-hao" data-drupal-link-system-path="product/6">Kem đặc có đường – Nhãn hiệu Hoàn Hảo</a> -->
+                                  <a class=" text-uppercase" href="/index.php/san-pham/kem-dac-co-duong-nhan-hieu-hoan-hao">Kem đặc có đường – Nhãn hiệu Hoàn Hảo</a>
+                                
+                                
+
+
+                            
+        </li>  
+        
+</ul>
+
+
+                   
+       </li> 
+  
+                  <li class="menu-icon menu-icon-56 text-uppercase nav-item menu-item">
+          <!-- <a href="/index.php/san-pham/kem-dac-co-duong-hieu-truong-sinh" data-drupal-link-system-path="product/29">Trường sinh</a> -->
+                                  <a class=" text-uppercase" href="/index.php/san-pham/kem-dac-co-duong-hieu-truong-sinh">Trường sinh</a>
+                                
+                                
+
+
+                            
+        </li>  
+        
+                  <li class="menu-icon menu-icon-49 text-uppercase nav-item menu-item">
+          <!-- <a href="/index.php/san-pham/san-pham-cho-doanh-nghiep" data-drupal-link-system-path="product/26">Sản phẩm cho doanh nghiệp</a> -->
+                                  <a class=" text-uppercase" href="/index.php/san-pham/san-pham-cho-doanh-nghiep">Sản phẩm cho doanh nghiệp</a>
+                                
+                                
+
+
+                            
+        </li>  
+        
+                  <li class="menu-icon menu-icon-57 text-uppercase nav-item menu-item">
+          <!-- <a href="/index.php/giay-chung-nhan-halal-fssc" data-drupal-link-system-path="node/80">Giấy chứng nhận chất lượng</a> -->
+                                  <a class=" text-uppercase" href="/index.php/giay-chung-nhan-halal-fssc">Giấy chứng nhận chất lượng</a>
+                                
+                                
+
+
+                            
+        </li>  
+        
+</ul>
+
+
+                   
+       </li> 
+  
+                  <li class="active nav-item text-uppercase item nav-item-2 nav-item">
+          <a href="/index.php/" class="nav-link is-active" data-drupal-link-system-path="<front>"><div class="wrapper-logo">
+            <div class="logo">
+                <div class="logo-img"></div>
+            </div>
+            </div> 
+          </a>
+        </li>        
+        
+                  <li class="menu-icon menu-icon-61 text-uppercase nav-item menu-item">
+          <!-- <a href="/index.php/giaoducdinhduong" data-drupal-link-system-path="node/83">Giáo dục dinh dưỡng</a> -->
+                                  <a class=" text-uppercase" href="/index.php/giaoducdinhduong">Giáo dục dinh dưỡng</a>
+                                
+                                
+
+
+                            
+        </li>  
+        
+                  <li class="menu-icon menu-icon-60 text-uppercase nav-item menu-item">
+          <!-- <a href="/index.php/tracnghiemtuongtac" data-drupal-link-system-path="node/82">Trắc nghiệm tương tác</a> -->
+                                  <a class=" text-uppercase" href="/index.php/tracnghiemtuongtac">Trắc nghiệm tương tác</a>
+                                
+                                
+
+
+                            
+        </li>  
+        
+</ul>
+
+  </nav>
+
+  </div>
+
+
+              
+            </div>
+        </div>
+    </nav>
+</header>
+
+
+<div class="container">
+    
+</div>
+
+<section >
+
+                <a id="main-content"></a>
+          <div class="region region-content">
+    <div id="block-yg-business-content" class="block block-system block-system-main-block">
+    
+        
+            <div id="dairy-nutrtion-page">
+      <div id="dairy-nutrition-1" class="template">
+        <div id="block-dairynutrition1" class="block block-block-content block-block-content7c57a081-89a9-4c01-9b1b-bb4fb136f316">
+    
+        
+            <div class="dairy-nutrition-block container">
+          <div class="description des-1 text-center">
+            
+  <div class="clearfix text-formatted field field--name-field-sub-body field--type-text-long field--label-above">
+    <div class="field__label">Sub body</div>
+              <div class="field__item"><h3 class="h3"> </h3>
+
+<h3 class="h3">Trong sữa có những thành phần dinh dưỡng gì?</h3>
+
+<p>Một ly sữa bao gồm đầy đủ các chất dinh dưỡng có thể thấy trong so sánh dưới</p>
+</div>
+          </div>
+
+        </div>
+          <div class="row ">
+              <div class="col-md-4 col-12 order-md-1 order-2">
+                  
+    <div class="field field--name-field-nutrition field--type-image field--label-above">
+        <div class="field__label">Nutrition</div>
+                <div class="field__items nutritrion-1">
+                                            <div class="field__item __image">  <img src="/sites/default/files/2022-05/egg_0_1.jpg" width="137" height="114" alt="Hàm lượng đạm của 1 quả trứng" title="Hàm lượng đạm của 1 quả trứng" loading="lazy" typeof="foaf:Image" class="img-fluid" />
+
+</div>
+                    <div class="__title">Hàm lượng đạm của 1 quả trứng</div>
+                                <div class="field__item __image">  <img src="/sites/default/files/2022-05/bean_0.jpg" width="125" height="117" alt="Hàm lượng vitamin B1 của 25g hạt hạnh nhân" title="Hàm lượng vitamin B1 của 25g hạt hạnh nhân" loading="lazy" typeof="foaf:Image" class="img-fluid" />
+
+</div>
+                    <div class="__title">Hàm lượng vitamin B1 của 25g hạt hạnh nhân</div>
+                                <div class="field__item __image">  <img src="/sites/default/files/2022-05/meat_0.jpg" width="103" height="93" alt="Hàm lượng vitamin B52 của 48g thịt bò" title="Hàm lượng vitamin B52 của 48g thịt bò" loading="lazy" typeof="foaf:Image" class="img-fluid" />
+
+</div>
+                    <div class="__title">Hàm lượng vitamin B52 của 48g thịt bò</div>
+                                <div class="field__item __image">  <img src="/sites/default/files/2022-05/other_0.jpg" width="149" height="85" alt="Hàm lượng i-ốt của 49g thịt cá" title="Hàm lượng i-ốt của 49g thịt cá" loading="lazy" typeof="foaf:Image" class="img-fluid" />
+
+</div>
+                    <div class="__title">Hàm lượng i-ốt của 49g thịt cá</div>
+                                </div>
+            </div>
+
+              </div>
+              <div class="col-md-4 col-12 order-md-2 order-1 dairy-dekstop">
+                  
+  <div class="field field--name-field-dairy field--type-image field--label-above">
+    <div class="field__label">Dairy</div>
+              <div class="field__item">  <img src="/sites/default/files/2022-05/lisua_1.jpg" width="439" height="648" alt="" loading="lazy" typeof="foaf:Image" class="img-fluid" />
+
+</div>
+          </div>
+
+                  <div class="description text-center" style="display: none">
+                      
+            <div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"><h3 class="h3">1 ly sữa 200ml cung cấp</h3>
+</div>
+      
+                  </div>
+              </div>
+              <div class="col-md-4 col-12 order-md-3 order-3">
+                  
+    <div class="field field--name-field-nutrition-2 field--type-image field--label-above">
+        <div class="field__label">Nutrition 2</div>
+                <div class="field__items nutritrion-2">
+                                        <div class="field__item __image">  <img src="/sites/default/files/2022-05/vegetable_0.jpg" width="168" height="131" alt="Hàm lượng canxi của 365g súp lơ xanh" title="Hàm lượng canxi của 365g súp lơ xanh" loading="lazy" typeof="foaf:Image" class="img-fluid" />
+
+</div>
+                <div class="__title">Hàm lượng canxi của 365g súp lơ xanh</div>
+                            <div class="field__item __image">  <img src="/sites/default/files/2022-05/sandwich_0.jpg" width="135" height="93" alt="Hàm lượng Phốt pho của 3 miếng bánh mì nguyên cám" title="Hàm lượng Phốt pho của 3 miếng bánh mì nguyên cám" loading="lazy" typeof="foaf:Image" class="img-fluid" />
+
+</div>
+                <div class="__title">Hàm lượng Phốt pho của 3 miếng bánh mì nguyên cám</div>
+                            <div class="field__item __image">  <img src="/sites/default/files/2022-05/banana_0.jpg" width="127" height="85" alt="Hàm lượng Kali của 1 quả chuối nhỏ" title="Hàm lượng Kali của 1 quả chuối nhỏ" loading="lazy" typeof="foaf:Image" class="img-fluid" />
+
+</div>
+                <div class="__title">Hàm lượng Kali của 1 quả chuối nhỏ</div>
+                                </div>
+            </div>
+
+              </div>
+          </div>
+          <div class="description des-2 text-center">
+              
+            <div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"><h3 class="h3">1 ly sữa 200ml cung cấp</h3>
+</div>
+      
+          </div>
+          <div class="information">
+              
+    >Nutrition Information
+                      <div class="paragraph paragraph--type--nutrition container paragraph--view-mode--default">
+                                            <div class="row info-child mx-auto">
+                                                            <div class="col-md-5 content offset-md-1 order-md-1 order-1">
+                                    
+  <div class="clearfix text-formatted field field--name-field-content field--type-text-long field--label-above">
+    <div class="field__label">Content</div>
+              <div class="field__item"><h3 class="h2">Những ưu điểm của sữa</h3>
+
+<p>Sữa, thành phần cơ bản nhất của tất cả các loại sản phảm được chế biến từ sữa, chứa đầy đủ các chất dinh dưỡng tự nhiên. Loại thực phẩm này đã được sử dụng suốt 10,000 năm. Và hầu hết các sản phẩm được làm từ sữa cũng đều chứa các thành phần dinh dưỡng tương đương.</p>
+</div>
+          </div>
+
+                                </div>
+                                <div class="col-md-5 col-12 order-md-2">
+                                    
+  <div class="field field--name-field-image field--type-image field--label-above">
+    <div class="field__label">Image</div>
+          <div class="field__items">
+              <div class="field__item">  <img src="/sites/default/files/2022-05/family.jpg" width="519" height="463" alt="family" title="family" loading="lazy" typeof="foaf:Image" class="img-fluid" />
+
+</div>
+              </div>
+      </div>
+
+                                </div>
+                            
+
+                    </div>
+                            </div>
+        
+              <div class="paragraph paragraph--type--nutrition container paragraph--view-mode--default">
+                                            <div class="row info-child mx-auto">
+                                                            <div class="col-md-5 offset-md-1">
+                                    
+  <div class="field field--name-field-image field--type-image field--label-above">
+    <div class="field__label">Image</div>
+          <div class="field__items">
+              <div class="field__item">  <img src="/sites/default/files/2022-05/doctor.jpg" width="675" height="819" alt="doctor" title="doctor" loading="lazy" typeof="foaf:Image" class="img-fluid" />
+
+</div>
+              </div>
+      </div>
+
+                                </div>
+                                <div class="col-md-5 content">
+                                    
+  <div class="clearfix text-formatted field field--name-field-content field--type-text-long field--label-above">
+    <div class="field__label">Content</div>
+              <div class="field__item"><h3 class="h2">Chúng ta nói gì về những ưu điểm của sữa?</h3>
+
+<p>Chúng ta nói gì về những ưu điểm của sữa? Sữa có rất nhiều tác dụng. Nếu chúng ta muốn chính mình và khách hàng nhớ các ưu điểm của sữa, chúng ta phải lựa chọn và tập trung vào cách truyền thông. Thông điệp "Sức mạnh của sữa" phải được nêu bật ra trong cách chúng ta giao tiếp. Chúng phải được viết dưới mức độ chi tiết khác nhau và đóng vai trò làm điểm khởi đầu cho các cánh truyền thông được định sẵn, dù có hay không đề cập đến thương hiệu.</p>
+
+<p>Bên cạnh "Sức mạnh của sữa" - thỏa mãn các quy định ràng buộc của Châu Âu, còn có "Sức mạnh của sữa chua", "Sức mạnh của sữa bò" và "Sức mạnh của phô mai" tương tự.</p>
+</div>
+          </div>
+
+                                </div>
+                            
+
+                    </div>
+                            </div>
+        
+            
+          </div>
+          <div class="row">
+              <div class="col-md-10 offset-md-1">
+                  
+    <div class="field field--name-field-nutrition-other field--type-entity-reference-revisions field--label-above">
+        <div class="field__label">Nutrition Other</div>
+                <div class="field__items nutritrion-1">
+                                        <div class="field__item __image">    <div class="paragraph paragraph--type--nutrition container paragraph--view-mode--default">
+                                            <div class="nutrition-grass">
+
+                        <div class="icon">
+                              <img src="/sites/default/files/2022-05/icon-1.jpg" width="54" height="57" alt="Những chất đạm trong sữa là gì?" title="Những chất đạm trong sữa là gì?" loading="lazy" typeof="foaf:Image" class="img-fluid" />
+
+
+                        </div>
+                        <div class="content">
+                                                            <h4 class="h4">
+                                    Những chất đạm trong sữa là gì?
+                                </h4>
+                                                        <div class="content text-left">
+                                
+  <div class="clearfix text-formatted field field--name-field-content field--type-text-long field--label-above">
+    <div class="field__label">Content</div>
+              <div class="field__item"><p>Sữa và các sản phẩm từ sữa là một nguồn bổ sung chất đạm quan trọng. 200ml sữa cung cấp trung bình 6 đến 7 gram đạm. Các loại đạm chính có trong sữa bò là caseins (80%) và whey (20%). Cả 2 loại đạm này đều có giá trị dinh dưỡng cao.</p></div>
+          </div>
+
+                            </div>
+                            <div class="image-content">
+                              
+                            </div>
+                        </div>
+                    </div>                    
+                            </div>
+        </div>
+                <div class="__title"></div>
+                            <div class="field__item __image">    <div class="paragraph paragraph--type--nutrition container paragraph--view-mode--default">
+                                            <div class="nutrition-grass">
+
+                        <div class="icon">
+                              <img src="/sites/default/files/2022-05/icon-2.jpg" width="44" height="57" alt="Những vitamin nào có trong sữa?" title="Những vitamin nào có trong sữa?" loading="lazy" typeof="foaf:Image" class="img-fluid" />
+
+
+                        </div>
+                        <div class="content">
+                                                            <h4 class="h4">
+                                    Những vitamin nào có trong sữa?
+                                </h4>
+                                                        <div class="content text-left">
+                                
+  <div class="clearfix text-formatted field field--name-field-content field--type-text-long field--label-above">
+    <div class="field__label">Content</div>
+              <div class="field__item"><p>Sữa tươi chứa một số vitamin với hàm lượng thấp hoặc tưng đối. Trong đó, vitamin B2 và B12 là quan trọng nhất vì chúng có sẵn một lượng đáng kể. Các vitamin này nhạy cảm với nhiệt độ cao. Do đó, lượng vitamin B2 và B12 sẽ giảm qua các bước chế biến như thanh trùng, khử trùng hoặc bay hơi. Tuy nhiên, hầu hết các sản phẩm sữa thanh trùng và sữa tiệt trùng vẫn đề cập tới khối lượng các vitamin này trên bao bì. Đối với rất nhiều quốc gia, và các sản phẩm từ sữa bò là nguồn quan trọng cung cấp vitamin B2 và B12 trong chế độ ăn uống của mọi người.</p></div>
+          </div>
+
+                            </div>
+                            <div class="image-content">
+                              
+                            </div>
+                        </div>
+                    </div>                    
+                            </div>
+        </div>
+                <div class="__title"></div>
+                                </div>
+            </div>
+
+              </div>
+          </div>
+        </div>
+    </div>
+
+    </div>
+    <div id="dairy-nutrition-2" class="template hidden">
+          </div>
+</div>
+
+    </div>
+
+  </div>
+
+    </section>
+
+
+
+<!-- FOOTER SECTION-->
+<section id="footer">
+    <div class="container wow fadeInUp">
+        <div class="row">
+
+            <div class="col-md-4 col-sm-12 footer-columns">
+              <div class="region region-footer-col-1">
+    <div id="block-cauchuyenchungtoi" class="block block-block-content block-block-content443e8dae-8a93-425e-b1ad-d5514eb20270">
+    
+            <h3 class="title-block container"><span>CÂU CHUYỆN CHÚNG TÔI</span></h3>
+        
+            
+            <div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"><ul>
+	<li><a href="/cauchuyendinhduong">Câu chuyện dinh dưỡng của Dutch Lady</a></li>
+</ul>
+</div>
+      
+    </div>
+
+  </div>
+
+            </div>
+
+            <div class="col-md-2 col-sm-12 footer-columns">
+                  <div class="region region-footer-col-2">
+    <div id="block-sanpham" class="block block-block-content block-block-contentacc85881-5f40-41d7-959f-821d31a114b1">
+    
+            <h3 class="title-block container"><span>SẢN PHẨM</span></h3>
+        
+            
+            <div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"><ul>
+	<li><a href="/san-pham/sua-tuoi-dutch-lady">Sữa tươi Dutch Lady</a></li>
+	<li><a href="/san-pham/sua-bich-dutch-lady">Sữa bịch Dutch Lady (220ML)</a></li>
+	<li><a href="/san-pham/sua-bich-dutch-lady-180ml">Sữa bịch Dutch Lady (180ML)</a></li>
+	<li><a href="/san-pham/sua-dutch-lady-cao-khoe">Sữa Dutch Lady cao khỏe</a></li>
+</ul></div>
+      
+    </div>
+
+  </div>
+
+            </div>
+
+
+            <div class="col-md-2 col-sm-12 footer-columns">
+              <div class="region region-footer-col-3">
+    <div id="block-gocdinhduong" class="block block-block-content block-block-content40557e37-1ae8-4459-abfc-e9dedd5f43a8">
+    
+            <h3 class="title-block container"><span>GÓC DINH DƯỠNG</span></h3>
+        
+            
+            <div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"><ul>
+	<li><a href="https://dutchlady.com.vn/cong_thuc_nau_an">Công thức nấu ăn</a></li>
+	<li><a href="https://dutchlady.com.vn/nutrition">Dinh dưỡng từ sữa</a></li>
+</ul>
+
+<p> </p>
+
+<p> </p>
+
+<p><a href="http://online.gov.vn/Home/WebDetails/53400?AspxAutoDetectCookieSupport=1" target="_blank"><img alt="logoSaleNoti" data-entity-type="file" height="76" src="/sites/default/files/inline-images/logoSaleNoti.png" width="201" /></a></p>
+</div>
+      
+    </div>
+<div id="block-footercopyright" class="block block-block-content block-block-content58d092a8-298f-4211-89fd-590ad3c1067f">
+    
+        
+            
+            <div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"><script>
+<!--//--><![CDATA[// ><!--
+
+window.onload = function() {
+    var anchor = document.querySelector('.copyright .footer-policy li.list-inline-item.right-border-footer > a');
+    if (anchor) {
+        anchor.href = "https://www.dutchlady.com.vn/sites/default/files/2023-08/24Jul23_FC_Privacy_Statement_VI.pdf";
+        anchor.target = "_blank";
+        
+        // Để tránh security vulnerability (rel=noopener)
+        anchor.rel = "noopener noreferrer";
+    }
+};
+
+
+//--><!]]>
+</script></div>
+      
+    </div>
+
+  </div>
+
+            </div>
+          <div class="col-md-4 col-sm-12 footer-columns">
+                    <div class="row text-center">
+    <style>
+        /* Định dạng footer với 3 cột */
+.region-footer .row {
+    display: flex;
+    justify-content: center; /* Căn giữa các cột */
+    flex-wrap: wrap; /* Đảm bảo các cột xuống hàng trên màn hình nhỏ */
+    margin: 0 auto;
+}
+
+.region-footer .col-md-4 {
+    text-align: center; /* Căn giữa nội dung trong từng cột */
+    padding: 10px;
+}
+
+.region-footer .col-md-4 > * {
+    margin: 0 auto; /* Căn giữa nội dung bên trong */
+}
+    </style>
+        <div class="col-md-6 col-sm-12">
+                            <div id="block-tintucsukien" class="block block-block-content block-block-content1de9b309-5f52-4414-8213-7a7cf586cd07">
+    
+            <h3 class="title-block container"><span>GÓC TRUYỀN THÔNG</span></h3>
+        
+            
+            <div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"><ul>
+	<li><a href="https://dutchlady.com.vn/tin-tuc-doanh-nghiep">Tin tức doanh nghiệp</a></li>
+	<li><a href="https://dutchlady.com.vn/tin-tuc">Tin tức khuyến mãi</a></li>
+</ul>
+</div>
+      
+    </div>
+
+                    </div>
+        <div class="col-md-6 col-sm-12">
+                            <div id="block-cactrangkhac" class="block block-block-content block-block-contentca36930c-8797-45d8-9f9f-9f7ca335df55">
+    
+            <h3 class="title-block container"><span>CÁC TRANG KHÁC</span></h3>
+        
+            
+            <div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"><ul class="list-inline footer-link internal">
+	<li class="list-inline-item"><a href="https://www.frieslandcampina.com/nl/"><img alt="foot1" data-entity-type="file" src="/sites/default/files/inline-images/logo1.png" /> </a></li>
+	<li class="list-inline-item"><a href="https://www.friso.com.vn/"><img alt="foot2" data-entity-type="file" src="/sites/default/files/inline-images/logo2.png" /></a></li>
+	<li class="list-inline-item"><a href="http://banthancuame.dutchlady.com.vn/"><img alt="foot3" data-entity-type="file" src="/sites/default/files/inline-images/footer-site3.png" /> </a></li>
+</ul>
+</div>
+      
+    </div>
+
+                    </div>
+        <div class="col-md-12 col-sm-12">
+                    </div>
+    </div>
+
+            </div>
+                                                                                                                                </div>
+    </div>
+</section>
+
+<div class="copyright">
+    <div class="footer-copyright text-center">
+        <ul class="list-inline footer-policy" style="margin-bottom:5px;">
+            <li class="list-inline-item right-border-footer">
+                <a href="">Chính sách bảo mật</a>
+            </li>
+            <li class="list-inline-item right-border-footer">
+                <a href="">Điều khoản sử dụng</a>
+            </li>
+            <li class="list-inline-item">
+                <a href="">Liên hệ</a>
+            </li>
+        </ul>
+    </div>
+    <div class="footer-copyright text-center">
+        Copyright 2015 Dutch Lady. All rights reserved.
+    </div>
+</div>
+<!-- END FOOTER SECTION -->
+
+
+  </div>
+
+   
+   <script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/","scriptPath":null,"pathPrefix":"","currentPath":"node\/11","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"en"},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"simple_popup_blocks":{"settings":[]},"user":{"uid":0,"permissionsHash":"f1a8f0d43a83aebca03f09d598e64287b62d6dd31f2488604cf2e09d666e5ede"}}</script>
+<script src="/core/assets/vendor/jquery/jquery.min.js?v=3.6.0"></script>
+<script src="/core/misc/polyfills/element.matches.js?v=9.3.22"></script>
+<script src="/core/misc/polyfills/object.assign.js?v=9.3.22"></script>
+<script src="/core/assets/vendor/once/once.min.js?v=1.0.1"></script>
+<script src="/core/assets/vendor/jquery-once/jquery.once.min.js?v=2.2.3"></script>
+<script src="/core/misc/drupalSettingsLoader.js?v=9.3.22"></script>
+<script src="/core/misc/drupal.js?v=9.3.22"></script>
+<script src="/core/misc/drupal.init.js?v=9.3.22"></script>
+<script src="/core/misc/jquery.once.bc.js?v=9.3.22"></script>
+<script src="/modules/contrib/simple_popup_blocks/js/simple_popup_blocks.js?v=9.3.22"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
+<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+<script src="https://unpkg.com/masonry-layout@4/dist/masonry.pkgd.min.js"></script>
+<script src="/themes/contrib/yg_business/js/wow.min.js?t5afsv"></script>
+<script src="/themes/contrib/yg_business/js/carousel.js?t5afsv"></script>
+<script src="/themes/contrib/yg_business/js/main.js?t5afsv"></script>
+<script src="/themes/contrib/yg_business/js/swiper.min.js?t5afsv"></script>
+<script src="/themes/contrib/yg_business/js/custom.js?t5afsv"></script>
+
+  <script type="text/javascript" src="//ws.sharethis.com/button/buttons.js"></script>
+  <script type="text/javascript">stLight.options({publisher: "ur-2a5997ed-217c-7513-cfce-beb8c2a8f16", doNotHash: false, doNotCopy: false, hashAddressBar: false, onhover: false});</script>
+ </body>
+</html>

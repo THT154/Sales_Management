@@ -1,0 +1,17 @@
+PyQt5==5.15.11
+qtawesome==1.4.2
+fastapi==0.115.12
+uvicorn[standard]==0.34.0
+SQLAlchemy==2.0.40
+pymysql==1.1.1
+python-jose[cryptography]==3.4.0
+passlib==1.7.4
+bcrypt==4.0.1
+python-dotenv==1.1.0
+pandas==2.2.3
+numpy==2.2.4
+matplotlib==3.10.1
+openpyxl==3.1.5
+requests==2.32.3
+python-multipart==0.0.20
+Pillow>=9.1.0
